@@ -1,9 +1,9 @@
 <?php
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
-include_once '/var/www/archeo-it/utils/database/connection.php';
-include_once '/var/www/archeo-it/utils/database/user.php';
-include_once '/var/www/archeo-it/utils/backend/log.php';
+include_once '/var/www/html/archeo-it/utils/database/connection.php';
+include_once '/var/www/html/archeo-it/utils/database/user.php';
+include_once '/var/www/html/archeo-it/utils/backend/log.php';
 function checkLogin($email, $password){
     /**
      * Allows to get the user password by its email.

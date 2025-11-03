@@ -1,6 +1,6 @@
 <?php
 
-include_once "/var/www/archeo-it/components/alert.php";
+include_once "/var/www/html/archeo-it/components/alert.php";
 
 /**
  * Allows to handle the user registration and login.
